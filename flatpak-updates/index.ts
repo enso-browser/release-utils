@@ -8,14 +8,14 @@ const templateMetadata = `
 <component type="desktop-application">
     <metadata_license>MIT</metadata_license>
     <project_license>MPL-2.0</project_license>
-    <id>app.zen_browser.zen</id>
+    <id>app.enso_browser.enso</id>
     <name>Zen</name>
     <summary>Stay focused, browse faster</summary>
-    <developer id="app.zen_browser.zen">
-       <name>Zen Team</name>
+    <developer id="app.enso_browser.enso">
+       <name>Enso Team</name>
     </developer>
     <replaces>
-      <id>io.github.zen_browser.zen</id>
+      <id>io.github.enso_browser.enso</id>
     </replaces>
 
     <description>
@@ -30,15 +30,15 @@ const templateMetadata = `
         </ul>
     </description>
 
-    <url type="homepage">https://zen-browser.app</url>
-    <url type="bugtracker">https://github.com/zen-browser/desktop/issues</url>
-    <url type="help">https://docs.zen-browser.app</url>
-    <url type="faq">https://docs.zen-browser.app/faq</url>
-    <url type="donation">https://www.patreon.com/zen_browser</url>
-    <url type="translate">https://crowdin.com/project/zen-browser</url>
-    <url type="contact">https://discord.gg/zen-browser</url>
-    <url type="vcs-browser">https://github.com/zen-browser</url>
-    <url type="contribute">https://docs.zen-browser.app/contribute/CONTRIBUTING</url>
+    <url type="homepage">https://enso-browser.app</url>
+    <url type="bugtracker">https://github.com/enso-browser/desktop/issues</url>
+    <url type="help">https://docs.enso-browser.app</url>
+    <url type="faq">https://docs.enso-browser.app/faq</url>
+    <url type="donation">https://www.patreon.com/enso_browser</url>
+    <url type="translate">https://crowdin.com/project/enso-browser</url>
+    <url type="contact">https://discord.gg/enso-browser</url>
+    <url type="vcs-browser">https://github.com/enso-browser</url>
+    <url type="contribute">https://docs.enso-browser.app/contribute/CONTRIBUTING</url>
 
     <branding>
         <color type="primary" scheme_preference="light">#d9d9d9</color>
@@ -47,18 +47,18 @@ const templateMetadata = `
 
     <screenshots>
         <screenshot type="default">
-            <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser.png</image>
+            <image>https://raw.githubusercontent.com/enso-browser/www/refs/heads/main/src/assets/browser.png</image>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser-splitview.png</image>
+            <image>https://raw.githubusercontent.com/enso-browser/www/refs/heads/main/src/assets/browser-splitview.png</image>
         </screenshot>
         <screenshot>
-            <image>https://raw.githubusercontent.com/zen-browser/www/refs/heads/main/src/assets/browser-compactmode.png</image>
+            <image>https://raw.githubusercontent.com/enso-browser/www/refs/heads/main/src/assets/browser-compactmode.png</image>
         </screenshot>
     </screenshots>
 
     <content_rating type="oars-1.1" />
-    <launchable type="desktop-id">app.zen_browser.zen.desktop</launchable>
+    <launchable type="desktop-id">app.enso_browser.enso.desktop</launchable>
 
     <requires>
         <display_length compare="ge">450</display_length>
@@ -91,7 +91,7 @@ function createReleasesTag(releases: Releases) {
     for (const [version, release] of Object.entries(releases).map((val) => val).reverse()) {
         releasesTag = releasesTag.ele('release', { version , date: release.date })
             .ele('url', { type: 'details' })
-                .txt(`https://zen-browser.app/release-notes/${version}`)
+                .txt(`https://enso-browser.app/release-notes/${version}`)
                 .up()
             .up();
     }
