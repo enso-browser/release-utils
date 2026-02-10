@@ -9,7 +9,7 @@ const templateMetadata = `
     <metadata_license>MIT</metadata_license>
     <project_license>MPL-2.0</project_license>
     <id>app.enso_browser.enso</id>
-    <name>Zen</name>
+    <name>Enso</name>
     <summary>Stay focused, browse faster</summary>
     <developer id="app.enso_browser.enso">
        <name>Enso Team</name>
@@ -19,7 +19,7 @@ const templateMetadata = `
     </replaces>
 
     <description>
-        <p>Zen is the best way to browse the web. Beautifully designed, privacy-focused, and packed with features. We care about your experience, not your data.</p>
+        <p>Enso is the best way to browse the web. Beautifully designed, privacy-focused, and packed with features. We care about your experience, not your data.</p>
         <ul>
             <li>Split view</li>
             <li>Web sidebar</li>
